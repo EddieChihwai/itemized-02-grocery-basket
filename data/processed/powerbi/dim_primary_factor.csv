@@ -1,0 +1,6 @@
+value_type_id,value_type_desc,plain_english_factor,is_factor_component
+1,Total,Total (All Factors),False
+2,Salary and benefits,Workers' Pay & Benefits,True
+3,Property income,"Business Profit, Rent, Interest & Depreciation",True
+4,Output taxes,Taxes (Net of Farm Subsidies),True
+5,Imported inputs,Imported Inputs & Ingredients,True

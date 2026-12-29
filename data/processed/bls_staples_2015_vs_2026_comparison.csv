@@ -1,0 +1,6 @@
+series_id,staple_name,us_unit,metric_unit,months_2015,months_2026_ytd,price_2015_us,price_2026_ytd_us,price_2015_metric,price_2026_ytd_metric,nominal_change_pct,wage_2015_usd_hr,wage_2026_ytd_usd_hr,work_mins_2015_us,work_mins_2026_ytd_us,work_mins_diff,work_mins_change_pct,cpi_2015_avg,cpi_2026_ytd_avg,peak_price_us_2015_2026,peak_month_2015_2026
+APU0000708111,"Eggs, Grade A Large",per dozen,per dozen,12,11,2.4694,2.3055,2.4694,2.3055,-6.64,25.0142,37.6191,5.9232,3.6772,-2.246,-37.92,242.25,320.906,6.227,2025-03
+APU0000702111,White Pan Bread,per lb,per kg,12,11,1.441,1.8385,3.1769,4.0531,27.58,25.0142,37.6191,3.4564,2.9322,-0.5242,-15.17,242.25,320.906,2.033,2024-01
+APU0000709112,Fresh Whole Milk,per gal,per L,12,11,3.4187,4.1635,0.9031,1.0999,21.79,25.0142,37.6191,8.2004,6.6406,-1.5598,-19.02,242.25,320.906,4.317,2026-06
+APU0000FF1101,Boneless Chicken Breast,per lb,per kg,12,11,3.41,4.1498,7.5178,9.1488,21.7,25.0142,37.6191,8.1794,6.6187,-1.5607,-19.08,242.25,320.906,4.746,2022-09
+APU0000703112,100% Ground Beef,per lb,per kg,12,11,4.1668,6.7979,9.1863,14.9868,63.14,25.0142,37.6191,9.9947,10.8422,0.8475,8.48,242.25,320.906,6.923,2026-08

@@ -1,0 +1,14 @@
+year,category_id,industry_group,plain_english_group,macro_bucket,cents_per_dollar,usd_per_50_basket,salary_benefits_cents,property_income_cents,output_taxes_cents,imported_inputs_cents,salary_benefits_usd_50,property_income_usd_50,output_taxes_usd_50,imported_inputs_usd_50
+2024,9,Food retail,Supermarkets & Grocery Stores,Supermarket Retail,29.0,14.5,15.9,7.8,4.6,0.6,7.95,3.9,2.3,0.3
+2024,6,Food processing,Food Factories & Packaging,"Factory, Logistics & Overhead",27.7,13.85,13.0,10.1,0.8,3.7,6.5,5.05,0.4,1.85
+2024,8,Food wholesale,Wholesale Distributors,"Factory, Logistics & Overhead",11.5,5.75,6.2,4.2,0.6,0.4,3.1,2.1,0.3,0.2
+2024,7,Transportation and storage,"Trucking, Rail & Cold Storage","Factory, Logistics & Overhead",6.3,3.15,3.5,2.3,0.2,0.3,1.75,1.15,0.1,0.15
+2024,4,Livestock,Livestock Farming,Farm & Ag Inputs,5.0,2.5,0.6,3.8,0.6,0.1,0.3,1.9,0.3,0.05
+2024,2,Agribusiness,"Farm Supplies & Inputs (Seeds, Feed, Fertilizer)",Farm & Ag Inputs,4.8,2.4,1.9,1.6,0.3,0.9,0.95,0.8,0.15,0.45
+2024,12,Finance and insurance,"Banks, Loans & Insurance","Factory, Logistics & Overhead",4.0,2.0,1.7,1.9,0.1,0.2,0.85,0.95,0.05,0.1
+2024,3,Crops,Crop Farming,Farm & Ag Inputs,3.9,1.95,1.0,2.4,-0.2,0.8,0.5,1.2,-0.1,0.4
+2024,11,Energy,"Electricity, Fuel & Gas","Factory, Logistics & Overhead",3.2,1.6,0.8,1.6,0.4,0.5,0.4,0.8,0.2,0.25
+2024,14,Advertising,Marketing & Advertising,"Factory, Logistics & Overhead",1.8,0.9,0.9,0.8,0.0,0.1,0.45,0.4,0.0,0.05
+2024,13,Legal and accounting,Legal & Accounting Services,"Factory, Logistics & Overhead",1.4,0.7,0.7,0.6,0.1,0.0,0.35,0.3,0.05,0.0
+2024,5,"Forestry, fishing, and agricultural services","Forestry, Fishing & Farm Services",Farm & Ag Inputs,1.3,0.65,0.8,0.2,0.0,0.2,0.4,0.1,0.0,0.1
+2024,10,Food services,Ancillary Food Services,"Factory, Logistics & Overhead",0.2,0.1,0.1,0.1,0.0,0.0,0.05,0.05,0.0,0.0

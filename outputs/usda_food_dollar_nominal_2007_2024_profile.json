@@ -1,0 +1,557 @@
+{
+  "file": {
+    "name": "usda_food_dollar_nominal_2007_2024.xlsx",
+    "path": "C:\\Projects\\01_active\\itemized-02-grocery-basket\\data\\raw\\usda_food_dollar_nominal_2007_2024.xlsx",
+    "size_mb": 9.346,
+    "sha256": "e94ce877205c59c6044ceaa2c394fac76e691c1877e48122beb6d2c1993662fd",
+    "excel_sheets": [
+      "ReadMe",
+      "Data",
+      "Data by factor",
+      "Data by year"
+    ]
+  },
+  "shape": {
+    "rows": 126901,
+    "columns": 13,
+    "exact_duplicate_rows": 0
+  },
+  "flags": {
+    "candidate_primary_keys": [],
+    "all_null_columns": [],
+    "constant_columns": [],
+    "high_null_columns_over_20pct": []
+  },
+  "columns": [
+    {
+      "name": "Data",
+      "dtype": "object",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 19,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 1",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 3,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 2",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 6,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 3",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 4,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 4",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 48,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 5",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 48,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 6",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 6,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 7",
+      "dtype": "object",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 20,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 8",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 22,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 9",
+      "dtype": "object",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 6,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 10",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 6,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 11",
+      "dtype": "str",
+      "non_null": 126901,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 3,
+      "candidate_pk": false
+    },
+    {
+      "name": "Unnamed: 12",
+      "dtype": "object",
+      "non_null": 126751,
+      "null_count": 150,
+      "null_pct": 0.12,
+      "unique_count": 28434,
+      "candidate_pk": false
+    }
+  ],
+  "numeric_profiles": {},
+  "date_profiles": {
+    "Data": {
+      "min": "1970-01-01 00:00:00.000002007",
+      "max": "1970-01-01 00:00:00.000002024",
+      "distinct_dates": 1,
+      "calendar_span_days": 1,
+      "parse_failures": 1,
+      "rows_by_weekday": {
+        "Thursday": 126900
+      }
+    }
+  },
+  "categorical_profiles": {
+    "Unnamed: 1": [
+      {
+        "value": "Food",
+        "count": 102600,
+        "pct": 80.85
+      },
+      {
+        "value": "Alcohol",
+        "count": 24300,
+        "pct": 19.15
+      },
+      {
+        "value": "Type",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 2": [
+      {
+        "value": "Food-at-home",
+        "count": 78300,
+        "pct": 61.7
+      },
+      {
+        "value": "Food-away-from-home",
+        "count": 21600,
+        "pct": 17.02
+      },
+      {
+        "value": "Alcohol-at-home",
+        "count": 10800,
+        "pct": 8.51
+      },
+      {
+        "value": "Alcohol-away-from-home",
+        "count": 10800,
+        "pct": 8.51
+      },
+      {
+        "value": "All",
+        "count": 5400,
+        "pct": 4.26
+      },
+      {
+        "value": "Channel",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 3": [
+      {
+        "value": "Detail",
+        "count": 110700,
+        "pct": 87.23
+      },
+      {
+        "value": "Channel total",
+        "count": 10800,
+        "pct": 8.51
+      },
+      {
+        "value": "Type total",
+        "count": 5400,
+        "pct": 4.26
+      },
+      {
+        "value": "Aggregation",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 6": [
+      {
+        "value": "Industry group by primary factor",
+        "count": 87984,
+        "pct": 69.33
+      },
+      {
+        "value": "Industry group bill",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "Primary factor bill",
+        "count": 6768,
+        "pct": 5.33
+      },
+      {
+        "value": "Total spending",
+        "count": 5076,
+        "pct": 4.0
+      },
+      {
+        "value": "Marketing bill",
+        "count": 3384,
+        "pct": 2.67
+      },
+      {
+        "value": "Concept",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 7": [
+      {
+        "value": "1",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "2",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "3",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "4",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "5",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "6",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "7",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "8",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "9",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "10",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "11",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "12",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "13",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "14",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "15",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "16",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "17",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "18",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "19",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "Category",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 8": [
+      {
+        "value": "Industry group total",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Agribusiness",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Crops",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Livestock",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Forestry, fishing, and agricultural services",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Food processing",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Transportation and storage",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Food wholesale",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Food retail",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Food services",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Energy",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Finance and insurance",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Legal and accounting",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Advertising",
+        "count": 8460,
+        "pct": 6.67
+      },
+      {
+        "value": "Total food dollars",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "Domestic food dollars",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "Imported food dollars",
+        "count": 1692,
+        "pct": 1.33
+      },
+      {
+        "value": "Farm share",
+        "count": 846,
+        "pct": 0.67
+      },
+      {
+        "value": "Farm value",
+        "count": 846,
+        "pct": 0.67
+      },
+      {
+        "value": "Marketing share",
+        "count": 846,
+        "pct": 0.67
+      },
+      {
+        "value": "Marketing value",
+        "count": 846,
+        "pct": 0.67
+      },
+      {
+        "value": "CategoryName",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 9": [
+      {
+        "value": "1",
+        "count": 32148,
+        "pct": 25.33
+      },
+      {
+        "value": "2",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "3",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "4",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "5",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "ValueType",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 10": [
+      {
+        "value": "Total",
+        "count": 32148,
+        "pct": 25.33
+      },
+      {
+        "value": "Salary and benefits",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "Property income",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "Output taxes",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "Imported inputs",
+        "count": 23688,
+        "pct": 18.67
+      },
+      {
+        "value": "ValueTypeDesc",
+        "count": 1,
+        "pct": 0.0
+      }
+    ],
+    "Unnamed: 11": [
+      {
+        "value": "Cents per domestic food dollar",
+        "count": 63450,
+        "pct": 50.0
+      },
+      {
+        "value": "Million U.S. dollars",
+        "count": 63450,
+        "pct": 50.0
+      },
+      {
+        "value": "Unit",
+        "count": 1,
+        "pct": 0.0
+      }
+    ]
+  }
+}

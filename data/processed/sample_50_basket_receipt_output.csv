@@ -1,0 +1,14 @@
+category_id,industry_group,cents_per_dollar,share_usd,basket_amount_usd,year,account_code,account_name
+9,Food retail,29.0,14.5,50.0,2024,Xf1100,Food at home
+6,Food processing,27.7,13.85,50.0,2024,Xf1100,Food at home
+8,Food wholesale,11.5,5.75,50.0,2024,Xf1100,Food at home
+7,Transportation and storage,6.3,3.15,50.0,2024,Xf1100,Food at home
+4,Livestock,5.0,2.5,50.0,2024,Xf1100,Food at home
+2,Agribusiness,4.8,2.4,50.0,2024,Xf1100,Food at home
+12,Finance and insurance,4.0,2.0,50.0,2024,Xf1100,Food at home
+3,Crops,3.9,1.95,50.0,2024,Xf1100,Food at home
+11,Energy,3.2,1.6,50.0,2024,Xf1100,Food at home
+14,Advertising,1.8,0.9,50.0,2024,Xf1100,Food at home
+13,Legal and accounting,1.4,0.7,50.0,2024,Xf1100,Food at home
+5,"Forestry, fishing, and agricultural services",1.3,0.65,50.0,2024,Xf1100,Food at home
+10,Food services,0.2,0.1,50.0,2024,Xf1100,Food at home

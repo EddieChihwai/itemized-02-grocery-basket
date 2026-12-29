@@ -1,0 +1,45 @@
+{
+  "file": {
+    "name": "usda_food_dollar_codebook.csv",
+    "path": "C:\\Projects\\01_active\\itemized-02-grocery-basket\\data\\raw\\usda_food_dollar_codebook.csv",
+    "size_mb": 0.035,
+    "sha256": "e3e725d8df46d02d71cdbd68bb2ce4c812138f3f1b899cf2464b3815f3672777",
+    "excel_sheets": []
+  },
+  "shape": {
+    "rows": 782,
+    "columns": 2,
+    "exact_duplicate_rows": 0
+  },
+  "flags": {
+    "candidate_primary_keys": [
+      "ACCOUNT"
+    ],
+    "all_null_columns": [],
+    "constant_columns": [],
+    "high_null_columns_over_20pct": []
+  },
+  "columns": [
+    {
+      "name": "ACCOUNT",
+      "dtype": "str",
+      "non_null": 782,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 782,
+      "candidate_pk": true
+    },
+    {
+      "name": "ACCOUNT_DESC",
+      "dtype": "str",
+      "non_null": 782,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 425,
+      "candidate_pk": false
+    }
+  ],
+  "numeric_profiles": {},
+  "date_profiles": {},
+  "categorical_profiles": {}
+}

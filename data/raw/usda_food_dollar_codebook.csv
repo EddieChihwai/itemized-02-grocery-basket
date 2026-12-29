@@ -1,0 +1,783 @@
+ACCOUNT,ACCOUNT_DESC
+A001,Oilseed farming
+A002,Grain farming
+A003,Vegetable and melon farming
+A004,Fruit and tree nut farming
+A005,"Greenhouse, nursery, and floriculture production"
+A006,Other crop farming
+A007,Dairy cattle and milk production
+A008,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming"
+A009,Poultry and egg production
+A010,"Animal production, except cattle and poultry and eggs"
+A011,Forestry and logging
+A012,"Fishing, hunting and trapping"
+A013,Support activities for agriculture and forestry
+A014,Oil and gas extraction
+A015,Coal mining
+A016,"Copper, nickel, lead, and zinc mining"
+A017,Stone mining and quarrying
+A018,"Iron, gold, silver, and other metal ore mining"
+A019,Other nonmetallic mineral mining and quarrying
+A020,Drilling oil and gas wells
+A021,Other support activities for mining
+A022,"Electric power generation, transmission, and distribution"
+A023,Natural gas distribution
+A024,"Water, sewage and other systems"
+A025,Maintenance and repair construction
+A026,"Education, hospital, and health structures"
+A027,Other nonresidential structures
+A028,Power and communication structures
+A029,Office and commercial structures
+A030,Transportation structures and highways and streets
+A031,Single-family residential structures
+A032,Other residential construction
+A033,Dog and cat food manufacturing
+A034,Other animal food manufacturing
+A035,Flour milling and malt manufacturing
+A036,Wet corn milling
+A037,Soybean and other oilseed processing
+A038,Fats and oils refining and blending
+A039,Breakfast cereal manufacturing
+A040,Sugar and confectionery product manufacturing
+A041,Frozen food manufacturing
+A042,"Fruit and vegetable canning, pickling, and drying"
+A043,Cheese manufacturing
+A044,"Dry, condensed, and evaporated dairy product manufacturing"
+A045,Fluid milk and butter manufacturing
+A046,Ice cream and frozen dessert manufacturing
+A047,Poultry processing
+A048,"Animal (except poultry) slaughtering, rendering, and processing"
+A049,Seafood product preparation and packaging
+A050,Bread and bakery product manufacturing
+A051,"Cookie, cracker, pasta, and tortilla manufacturing"
+A052,Snack food manufacturing
+A053,Coffee and tea manufacturing
+A054,Flavoring syrup and concentrate manufacturing
+A055,Seasoning and dressing manufacturing
+A056,All other food manufacturing
+A057,Soft drink and ice manufacturing
+A058,Breweries
+A059,Wineries
+A060,Distilleries
+A061,Tobacco product manufacturing
+A062,"Fiber, yarn, and thread mills"
+A063,Fabric mills
+A064,Textile and fabric finishing and fabric coating mills
+A065,Carpet and rug mills
+A066,Curtain and linen mills
+A067,Other textile product mills
+A068,Apparel manufacturing
+A069,Leather and allied product manufacturing
+A070,Sawmills and wood preservation
+A071,"Veneer, plywood, and engineered wood product manufacturing"
+A072,Millwork
+A073,All other wood product manufacturing
+A074,Pulp mills
+A075,Paper mills
+A076,Paperboard mills
+A077,Paperboard container manufacturing
+A078,Paper Bag and Coated and Treated Paper Manufacturing
+A079,Stationery product manufacturing
+A080,Sanitary paper product manufacturing
+A081,All other converted paper product manufacturing
+A082,Printing
+A083,Support activities for printing
+A084,Petroleum refineries
+A085,Asphalt paving mixture and block manufacturing
+A086,Asphalt shingle and coating materials manufacturing
+A087,Other petroleum and coal products manufacturing
+A088,Petrochemical manufacturing
+A089,Industrial gas manufacturing
+A090,Synthetic dye and pigment manufacturing
+A091,Other basic inorganic chemical manufacturing
+A092,Other basic organic chemical manufacturing
+A093,Plastics material and resin manufacturing
+A094,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing
+A095,Fertilizer manufacturing
+A096,Pesticide and other agricultural chemical manufacturing
+A097,Medicinal and botanical manufacturing
+A098,Pharmaceutical preparation manufacturing
+A099,In-vitro diagnostic substance manufacturing
+A100,Biological product (except diagnostic) manufacturing
+A101,Paint and coating manufacturing
+A102,Adhesive manufacturing
+A103,Soap and cleaning compound manufacturing
+A104,Toilet preparation manufacturing
+A105,Printing ink manufacturing
+A106,All other chemical product and preparation manufacturing
+A107,Plastics packaging materials and unlaminated film and sheet manufacturing
+A108,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing"
+A109,"Laminated plastics plate, sheet (except packaging), and shape manufacturing"
+A110,Polystyrene foam product manufacturing
+A111,Urethane and other foam product (except polystyrene) manufacturing
+A112,Plastics bottle manufacturing
+A113,Other plastics product manufacturing
+A114,Tire manufacturing
+A115,Rubber and plastics hoses and belting manufacturing
+A116,Other rubber product manufacturing
+A117,Clay product and refractory manufacturing
+A118,Glass and glass product manufacturing
+A119,Cement manufacturing
+A120,Ready-mix concrete manufacturing
+A121,"Concrete pipe, brick, and block manufacturing"
+A122,Other concrete product manufacturing
+A123,Lime and gypsum product manufacturing
+A124,Abrasive product manufacturing
+A125,Cut stone and stone product manufacturing
+A126,Ground or treated mineral and earth manufacturing
+A127,Mineral wool manufacturing
+A128,Miscellaneous nonmetallic mineral products
+A129,Iron and steel mills and ferroalloy manufacturing
+A130,Steel product manufacturing from purchased steel
+A131,Alumina refining and primary aluminum production
+A132,Secondary smelting and alloying of aluminum
+A133,Aluminum product manufacturing from purchased aluminum
+A134,Nonferrous metal (except aluminum) smelting and refining
+A135,"Copper rolling, drawing, extruding and alloying"
+A136,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying"
+A137,Ferrous metal foundries
+A138,Nonferrous metal foundries
+A139,Custom roll forming
+A140,"Metal crown, closure, and other metal stamping (except automotive)"
+A141,"All other forging, stamping, and sintering"
+A142,Cutlery and handtool manufacturing
+A143,Plate work and fabricated structural product manufacturing
+A144,Ornamental and architectural metal products manufacturing
+A145,Power boiler and heat exchanger manufacturing
+A146,Metal tank (heavy gauge) manufacturing
+A147,"Metal can, box, and other metal container (light gauge) manufacturing"
+A148,Hardware manufacturing
+A149,Spring and wire product manufacturing
+A150,Machine shops
+A151,"Turned product and screw, nut, and bolt manufacturing"
+A152,"Coating, engraving, heat treating and allied activities"
+A153,Plumbing fixture fitting and trim manufacturing
+A154,Valve and fittings other than plumbing
+A155,Ball and roller bearing manufacturing
+A156,Fabricated pipe and pipe fitting manufacturing
+A157,Other fabricated metal manufacturing
+A158,"Ammunition, arms, ordnance, and accessories manufacturing"
+A159,Farm machinery and equipment manufacturing
+A160,Lawn and garden equipment manufacturing
+A161,Construction machinery manufacturing
+A162,Mining and oil and gas field machinery manufacturing
+A163,Semiconductor machinery manufacturing
+A164,Other industrial machinery manufacturing
+A165,Optical instrument and lens manufacturing
+A166,Photographic and photocopying equipment manufacturing
+A167,Other commercial and service industry machinery manufacturing
+A168,Industrial and commercial fan and blower and air purification equipment manufacturing
+A169,Heating equipment (except warm air furnaces) manufacturing
+A170,"Air conditioning, refrigeration, and warm air heating equipment manufacturing"
+A171,Industrial mold manufacturing
+A172,"Special tool, die, jig, and fixture manufacturing"
+A173,Machine tool manufacturing
+A174,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing"
+A175,Turbine and turbine generator set units manufacturing
+A176,"Speed changer, industrial high-speed drive, and gear manufacturing"
+A177,Mechanical power transmission equipment manufacturing
+A178,Other engine equipment manufacturing
+A179,Air and gas compressor manufacturing
+A180,Measuring dispensing and other pumping equipment manufacturing
+A181,Material handling equipment manufacturing
+A182,Power-driven handtool manufacturing
+A183,Packaging machinery manufacturing
+A184,Industrial process furnace and oven manufacturing
+A185,Other general purpose machinery manufacturing
+A186,Fluid power process machinery
+A187,Electronic computer manufacturing
+A188,Computer storage device manufacturing
+A189,Computer terminals and other computer peripheral equipment manufacturing
+A190,Telephone apparatus manufacturing
+A191,Broadcast and wireless communications equipment
+A192,Other communications equipment manufacturing
+A193,Audio and video equipment manufacturing
+A194,Semiconductor and related device manufacturing
+A195,Printed circuit assembly (electronic assembly) manufacturing
+A196,Other electronic component manufacturing
+A197,Electromedical and electrotherapeutic apparatus manufacturing
+A198,"Search, detection, and navigation instruments manufacturing"
+A199,Automatic environmental control manufacturing
+A200,Industrial process variable instruments manufacturing
+A201,Totalizing fluid meter and counting device manufacturing
+A202,Electricity and signal testing instruments manufacturing
+A203,Analytical laboratory instrument manufacturing
+A204,Irradiation apparatus manufacturing
+A205,"Watch, clock, and other measuring and controlling device manufacturing"
+A206,Manufacturing and reproducing magnetic and optical media
+A207,Electric lamp bulb and part manufacturing
+A208,Lighting fixture manufacturing
+A209,Small electrical appliance manufacturing
+A210,Major household appliance manufacturing
+A214,"Power, distribution, and specialty transformer manufacturing"
+A215,Motor and generator manufacturing
+A216,Switchgear and switchboard apparatus manufacturing
+A217,Relay and industrial control manufacturing
+A218,Storage battery manufacturing
+A219,Primary battery manufacturing
+A220,Communication and energy wire and cable manufacturing
+A221,Wiring device manufacturing
+A222,Carbon and graphite product manufacturing
+A223,All other miscellaneous electrical equipment and component manufacturing
+A224,Automobile manufacturing
+A225,Light truck and utility vehicle manufacturing
+A226,Heavy duty truck manufacturing
+A227,Motor vehicle body manufacturing
+A228,Truck trailer manufacturing
+A229,Motor home manufacturing
+A230,Travel trailer and camper manufacturing
+A231,Motor vehicle gasoline engine and engine parts manufacturing
+A232,Motor vehicle electrical and electronic equipment manufacturing
+A233,Motor vehicle transmission and power train parts manufacturing
+A234,Motor vehicle seating and interior trim manufacturing
+A235,Motor vehicle metal stamping
+A236,Other motor vehicle parts manufacturing
+A237,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing"
+A238,Aircraft manufacturing
+A239,Aircraft engine and engine parts manufacturing
+A240,Other aircraft parts and auxiliary equipment manufacturing
+A241,Guided missile and space vehicle manufacturing
+A242,Propulsion units and parts for space vehicles and guided missiles
+A243,Railroad rolling stock manufacturing
+A244,Ship building and repairing
+A245,Boat building
+A246,"Motorcycle, bicycle, and parts manufacturing"
+A247,"Military armored vehicle, tank, and tank component manufacturing"
+A248,All other transportation equipment manufacturing
+A249,Wood kitchen cabinet and countertop manufacturing
+A250,Upholstered household furniture manufacturing
+A251,Nonupholstered wood household furniture manufacturing
+A252,Institutional furniture manufacturing
+A253,Other household nonupholstered furniture
+A254,"Showcase, partition, shelving, and locker manufacturing"
+A255,Office furniture and custom architectural woodwork and millwork manufacturing
+A256,Other furniture related product manufacturing
+A257,Surgical and medical instrument manufacturing
+A258,Surgical appliance and supplies manufacturing
+A259,Dental equipment and supplies manufacturing
+A260,Ophthalmic goods manufacturing
+A261,Dental laboratories
+A262,Jewelry and silverware manufacturing
+A263,Sporting and athletic goods manufacturing
+A264,"Doll, toy, and game manufacturing"
+A265,Office supplies (except paper) manufacturing
+A266,Sign manufacturing
+A267,All other miscellaneous manufacturing
+A269,Motor vehicle and motor vehicle parts and supplies
+A270,Professional and commercial equipment and supplies
+A271,Household appliances and electrical and electronic goods 
+A272,"Machinery, equipment, and supplies"
+A273,Other durable goods merchant wholesalers
+A274,Drugs and druggists' sundries
+A275,Grocery and related product wholesalers 
+A276,Petroleum and petroleum products
+A277,Other nondurable goods merchant wholesalers
+A278,Wholesale electronic markets and agents and brokers
+A279,Motor vehicle and parts dealers
+A280,Building material and garden equipment and supplies dealers
+A281,Food and beverage stores
+A282,Health and personal care stores
+A283,Gasoline stations
+A284,Clothing and clothing accessories stores
+A285,General merchandise stores
+A286,Nonstore retailers
+A287,All other retail
+A288,Air transportation
+A289,Rail transportation
+A290,Water transportation
+A291,Truck transportation
+A292,Transit and ground passenger transportation
+A293,Pipeline transportation
+A294,Scenic and sightseeing transportation and support activities for transportation
+A295,Couriers and messengers
+A296,Warehousing and storage
+A297,"Newspaper, periodical, book, and directory publishers"
+A298,Software publishers
+A299,Motion picture and sound recording industries
+A300,Broadcasting (except internet)
+A301,Wired telecommunications carriers
+A302,Wireless telecommunications carriers (except satellite)
+A303,"Other telecommunications, including satellite"
+A304,"Data processing, hosting, and related services"
+A305,Other information services
+A306,"Federal Reserve banks, credit intermediation, and related activities"
+A307,"Securities, commodity contracts, and investments"
+A308,Direct life insurance carriers
+A309,"Insurance carriers, except direct life"
+A310,"Agencies, brokerages, and other insurance related activities"
+A311,"Funds, trusts, and other financial vehicles"
+A312,Owner-occupied housing
+A313,Tenant-occupied housing
+A314,Other real estate
+A315,Rental and leasing services and lessors of intangible assets
+A316,Legal services
+A317,"Accounting, tax preparation, bookkeeping, and payroll services"
+A318,"Architectural, engineering, and related services"
+A319,"Specialized design services and other professional, scientific, and technical services"
+A320,Computer systems design and related services
+A321,"Management, scientific, and technical consulting services"
+A322,Scientific research and development services
+A323,"Advertising, public relations, and related services"
+A324,Management of companies and enterprises
+A325,Other administrative and support services
+A326,Employment services
+A327,Services to buildings and dwellings
+A328,Waste management and remediation services
+A329,Educational services
+A330,Offices of physicians
+A331,Offices of dentists
+A332,Offices of other health practitioners
+A333,Outpatient care centers
+A334,Other ambulatory health care services
+A335,Hospitals
+A336,Nursing and residential care facilities
+A337,Social assistance
+A338,"Performing arts, spectator sports, museums, and related activities"
+A339,"Amusements, gambling, and recreation industries"
+A340,Accommodation
+A341,Full-service restaurants
+A342,Limited-service restaurants
+A343,All other food and drinking places
+A344,Repair and maintenance
+A345,Personal and laundry services
+A346,"Religious, grantmaking, civic, professional, and similar organizations"
+A347,Private households
+A348,State and local government (educational services)
+A349,State and local government (hospitals and health services)
+A350,State and local government (other services)
+A351,Federal government enterprises
+A352,State and local government enterprises
+A353,Federal general government (defense)
+A354,Federal general government (nondefense)
+A358,Food and softdrinks at full-service restaurants
+A359,Food and softdrinks at limited-service restaurants
+A360,Food and softdrinks at all other food and drinking places
+A361,Alcoholic beverages at full-service restaurants
+A362,Alcoholic beverages at limited-service restaurants
+A363,Alcoholic beverages at all other food and drinking places
+A364,Mineral procurement for table salt
+A365,Organic and other chemical procurement for food ingredients
+C001,Oilseed farming
+C002,Grain farming
+C003,Vegetable and melon farming
+C004,Fruit and tree nut farming
+C005,"Greenhouse, nursery, and floriculture production"
+C006,Other crop farming
+C007,Dairy cattle and milk production
+C008,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming"
+C009,Poultry and egg production
+C010,"Animal production, except cattle and poultry and eggs"
+C011,Forestry and logging
+C012,"Fishing, hunting and trapping"
+C013,Support activities for agriculture and forestry
+C014,Oil and gas extraction
+C015,Coal mining
+C016,"Copper, nickel, lead, and zinc mining"
+C017,Stone mining and quarrying
+C018,"Iron, gold, silver, and other metal ore mining"
+C019,Other nonmetallic mineral mining and quarrying
+C020,Drilling oil and gas wells
+C021,Other support activities for mining
+C022,"Electric power generation, transmission, and distribution"
+C023,Natural gas distribution
+C024,"Water, sewage and other systems"
+C025,Maintenance and repair construction
+C026,"Education, hospital, and health structures"
+C027,Other nonresidential structures
+C028,Power and communication structures
+C029,Office and commercial structures
+C030,Transportation structures and highways and streets
+C031,Single-family residential structures
+C032,Other residential construction
+C033,Dog and cat food manufacturing
+C034,Other animal food manufacturing
+C035,Flour milling and malt manufacturing
+C036,Wet corn milling
+C037,Soybean and other oilseed processing
+C038,Fats and oils refining and blending
+C039,Breakfast cereal manufacturing
+C040,Sugar and confectionery product manufacturing
+C041,Frozen food manufacturing
+C042,"Fruit and vegetable canning, pickling, and drying"
+C043,Cheese manufacturing
+C044,"Dry, condensed, and evaporated dairy product manufacturing"
+C045,Fluid milk and butter manufacturing
+C046,Ice cream and frozen dessert manufacturing
+C047,Poultry processing
+C048,"Animal (except poultry) slaughtering, rendering, and processing"
+C049,Seafood product preparation and packaging
+C050,Bread and bakery product manufacturing
+C051,"Cookie, cracker, pasta, and tortilla manufacturing"
+C052,Snack food manufacturing
+C053,Coffee and tea manufacturing
+C054,Flavoring syrup and concentrate manufacturing
+C055,Seasoning and dressing manufacturing
+C056,All other food manufacturing
+C057,Soft drink and ice manufacturing
+C058,Breweries
+C059,Wineries
+C060,Distilleries
+C061,Tobacco product manufacturing
+C062,"Fiber, yarn, and thread mills"
+C063,Fabric mills
+C064,Textile and fabric finishing and fabric coating mills
+C065,Carpet and rug mills
+C066,Curtain and linen mills
+C067,Other textile product mills
+C068,Apparel manufacturing
+C069,Leather and allied product manufacturing
+C070,Sawmills and wood preservation
+C071,"Veneer, plywood, and engineered wood product manufacturing"
+C072,Millwork
+C073,All other wood product manufacturing
+C074,Pulp mills
+C075,Paper mills
+C076,Paperboard mills
+C077,Paperboard container manufacturing
+C078,Paper Bag and Coated and Treated Paper Manufacturing
+C079,Stationery product manufacturing
+C080,Sanitary paper product manufacturing
+C081,All other converted paper product manufacturing
+C082,Printing
+C083,Support activities for printing
+C084,Petroleum refineries
+C085,Asphalt paving mixture and block manufacturing
+C086,Asphalt shingle and coating materials manufacturing
+C087,Other petroleum and coal products manufacturing
+C088,Petrochemical manufacturing
+C089,Industrial gas manufacturing
+C090,Synthetic dye and pigment manufacturing
+C091,Other basic inorganic chemical manufacturing
+C092,Other basic organic chemical manufacturing
+C093,Plastics material and resin manufacturing
+C094,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing
+C095,Fertilizer manufacturing
+C096,Pesticide and other agricultural chemical manufacturing
+C097,Medicinal and botanical manufacturing
+C098,Pharmaceutical preparation manufacturing
+C099,In-vitro diagnostic substance manufacturing
+C100,Biological product (except diagnostic) manufacturing
+C101,Paint and coating manufacturing
+C102,Adhesive manufacturing
+C103,Soap and cleaning compound manufacturing
+C104,Toilet preparation manufacturing
+C105,Printing ink manufacturing
+C106,All other chemical product and preparation manufacturing
+C107,Plastics packaging materials and unlaminated film and sheet manufacturing
+C108,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing"
+C109,"Laminated plastics plate, sheet (except packaging), and shape manufacturing"
+C110,Polystyrene foam product manufacturing
+C111,Urethane and other foam product (except polystyrene) manufacturing
+C112,Plastics bottle manufacturing
+C113,Other plastics product manufacturing
+C114,Tire manufacturing
+C115,Rubber and plastics hoses and belting manufacturing
+C116,Other rubber product manufacturing
+C117,Clay product and refractory manufacturing
+C118,Glass and glass product manufacturing
+C119,Cement manufacturing
+C120,Ready-mix concrete manufacturing
+C121,"Concrete pipe, brick, and block manufacturing"
+C122,Other concrete product manufacturing
+C123,Lime and gypsum product manufacturing
+C124,Abrasive product manufacturing
+C125,Cut stone and stone product manufacturing
+C126,Ground or treated mineral and earth manufacturing
+C127,Mineral wool manufacturing
+C128,Miscellaneous nonmetallic mineral products
+C129,Iron and steel mills and ferroalloy manufacturing
+C130,Steel product manufacturing from purchased steel
+C131,Alumina refining and primary aluminum production
+C133,Aluminum product manufacturing from purchased aluminum
+C134,Nonferrous metal (except aluminum) smelting and refining
+C135,"Copper rolling, drawing, extruding and alloying"
+C136,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying"
+C137,Ferrous metal foundries
+C138,Nonferrous metal foundries
+C139,Custom roll forming
+C140,"Metal crown, closure, and other metal stamping (except automotive)"
+C141,"All other forging, stamping, and sintering"
+C142,Cutlery and handtool manufacturing
+C143,Plate work and fabricated structural product manufacturing
+C144,Ornamental and architectural metal products manufacturing
+C145,Power boiler and heat exchanger manufacturing
+C146,Metal tank (heavy gauge) manufacturing
+C147,"Metal can, box, and other metal container (light gauge) manufacturing"
+C148,Hardware manufacturing
+C149,Spring and wire product manufacturing
+C150,Machine shops
+C151,"Turned product and screw, nut, and bolt manufacturing"
+C152,"Coating, engraving, heat treating and allied activities"
+C153,Plumbing fixture fitting and trim manufacturing
+C154,Valve and fittings other than plumbing
+C155,Ball and roller bearing manufacturing
+C156,Fabricated pipe and pipe fitting manufacturing
+C157,Other fabricated metal manufacturing
+C158,"Ammunition, arms, ordnance, and accessories manufacturing"
+C159,Farm machinery and equipment manufacturing
+C160,Lawn and garden equipment manufacturing
+C161,Construction machinery manufacturing
+C162,Mining and oil and gas field machinery manufacturing
+C163,Semiconductor machinery manufacturing
+C164,Other industrial machinery manufacturing
+C165,Optical instrument and lens manufacturing
+C166,Photographic and photocopying equipment manufacturing
+C167,Other commercial and service industry machinery manufacturing
+C168,Industrial and commercial fan and blower and air purification equipment manufacturing
+C169,Heating equipment (except warm air furnaces) manufacturing
+C170,"Air conditioning, refrigeration, and warm air heating equipment manufacturing"
+C171,Industrial mold manufacturing
+C172,"Special tool, die, jig, and fixture manufacturing"
+C173,Machine tool manufacturing
+C174,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing"
+C175,Turbine and turbine generator set units manufacturing
+C176,"Speed changer, industrial high-speed drive, and gear manufacturing"
+C177,Mechanical power transmission equipment manufacturing
+C178,Other engine equipment manufacturing
+C179,Air and gas compressor manufacturing
+C180,Measuring dispensing and other pumping equipment manufacturing
+C181,Material handling equipment manufacturing
+C182,Power-driven handtool manufacturing
+C183,Packaging machinery manufacturing
+C184,Industrial process furnace and oven manufacturing
+C185,Other general purpose machinery manufacturing
+C186,Fluid power process machinery
+C187,Electronic computer manufacturing
+C188,Computer storage device manufacturing
+C189,Computer terminals and other computer peripheral equipment manufacturing
+C190,Telephone apparatus manufacturing
+C191,Broadcast and wireless communications equipment
+C192,Other communications equipment manufacturing
+C193,Audio and video equipment manufacturing
+C194,Semiconductor and related device manufacturing
+C195,Printed circuit assembly (electronic assembly) manufacturing
+C196,Other electronic component manufacturing
+C197,Electromedical and electrotherapeutic apparatus manufacturing
+C198,"Search, detection, and navigation instruments manufacturing"
+C199,Automatic environmental control manufacturing
+C200,Industrial process variable instruments manufacturing
+C201,Totalizing fluid meter and counting device manufacturing
+C202,Electricity and signal testing instruments manufacturing
+C203,Analytical laboratory instrument manufacturing
+C204,Irradiation apparatus manufacturing
+C205,"Watch, clock, and other measuring and controlling device manufacturing"
+C206,Manufacturing and reproducing magnetic and optical media
+C207,Electric lamp bulb and part manufacturing
+C208,Lighting fixture manufacturing
+C209,Small electrical appliance manufacturing
+C210,Major household appliance manufacturing
+C214,"Power, distribution, and specialty transformer manufacturing"
+C215,Motor and generator manufacturing
+C216,Switchgear and switchboard apparatus manufacturing
+C217,Relay and industrial control manufacturing
+C218,Storage battery manufacturing
+C219,Primary battery manufacturing
+C220,Communication and energy wire and cable manufacturing
+C221,Wiring device manufacturing
+C222,Carbon and graphite product manufacturing
+C223,All other miscellaneous electrical equipment and component manufacturing
+C224,Automobile manufacturing
+C225,Light truck and utility vehicle manufacturing
+C226,Heavy duty truck manufacturing
+C227,Motor vehicle body manufacturing
+C228,Truck trailer manufacturing
+C229,Motor home manufacturing
+C230,Travel trailer and camper manufacturing
+C231,Motor vehicle gasoline engine and engine parts manufacturing
+C232,Motor vehicle electrical and electronic equipment manufacturing
+C233,Motor vehicle transmission and power train parts manufacturing
+C234,Motor vehicle seating and interior trim manufacturing
+C235,Motor vehicle metal stamping
+C236,Other motor vehicle parts manufacturing
+C237,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing"
+C238,Aircraft manufacturing
+C239,Aircraft engine and engine parts manufacturing
+C240,Other aircraft parts and auxiliary equipment manufacturing
+C241,Guided missile and space vehicle manufacturing
+C242,Propulsion units and parts for space vehicles and guided missiles
+C243,Railroad rolling stock manufacturing
+C244,Ship building and repairing
+C245,Boat building
+C246,"Motorcycle, bicycle, and parts manufacturing"
+C247,"Military armored vehicle, tank, and tank component manufacturing"
+C248,All other transportation equipment manufacturing
+C249,Wood kitchen cabinet and countertop manufacturing
+C250,Upholstered household furniture manufacturing
+C251,Nonupholstered wood household furniture manufacturing
+C252,Institutional furniture manufacturing
+C253,Other household nonupholstered furniture
+C254,"Showcase, partition, shelving, and locker manufacturing"
+C255,Office furniture and custom architectural woodwork and millwork manufacturing
+C256,Other furniture related product manufacturing
+C257,Surgical and medical instrument manufacturing
+C258,Surgical appliance and supplies manufacturing
+C259,Dental equipment and supplies manufacturing
+C260,Ophthalmic goods manufacturing
+C261,Dental laboratories
+C262,Jewelry and silverware manufacturing
+C263,Sporting and athletic goods manufacturing
+C264,"Doll, toy, and game manufacturing"
+C265,Office supplies (except paper) manufacturing
+C266,Sign manufacturing
+C267,All other miscellaneous manufacturing
+C269,Motor vehicle and motor vehicle parts and supplies
+C270,Professional and commercial equipment and supplies
+C271,Household appliances and electrical and electronic goods 
+C272,"Machinery, equipment, and supplies"
+C273,Other durable goods merchant wholesalers
+C274,Drugs and druggists' sundries
+C275,Grocery and related product wholesalers 
+C276,Petroleum and petroleum products
+C277,Other nondurable goods merchant wholesalers
+C278,Wholesale electronic markets and agents and brokers
+C279,Motor vehicle and parts dealers
+C280,Building material and garden equipment and supplies dealers
+C281,Food and beverage stores
+C282,Health and personal care stores
+C283,Gasoline stations
+C284,Clothing and clothing accessories stores
+C285,General merchandise stores
+C286,Nonstore retailers
+C287,All other retail
+C288,Air transportation
+C289,Rail transportation
+C290,Water transportation
+C291,Truck transportation
+C292,Transit and ground passenger transportation
+C293,Pipeline transportation
+C294,Scenic and sightseeing transportation and support activities for transportation
+C295,Couriers and messengers
+C296,Warehousing and storage
+C297,"Newspaper, periodical, book, and directory publishers"
+C298,Software publishers
+C299,Motion picture and sound recording industries
+C300,Broadcasting (except internet)
+C301,Wired telecommunications carriers
+C302,Wireless telecommunications carriers (except satellite)
+C303,"Other telecommunications, including satellite"
+C304,"Data processing, hosting, and related services"
+C305,Other information services
+C306,"Federal Reserve banks, credit intermediation, and related activities"
+C307,"Securities, commodity contracts, and investments"
+C308,Direct life insurance carriers
+C309,"Insurance carriers, except direct life"
+C310,"Agencies, brokerages, and other insurance related activities"
+C311,"Funds, trusts, and other financial vehicles"
+C312,Owner-occupied housing
+C313,Tenant-occupied housing
+C314,Other real estate
+C315,Rental and leasing services and lessors of intangible assets
+C316,Legal services
+C317,"Accounting, tax preparation, bookkeeping, and payroll services"
+C318,"Architectural, engineering, and related services"
+C319,"Specialized design services and other professional, scientific, and technical services"
+C320,Computer systems design and related services
+C321,"Management, scientific, and technical consulting services"
+C322,Scientific research and development services
+C323,"Advertising, public relations, and related services"
+C324,Management of companies and enterprises
+C325,Other administrative and support services
+C326,Employment services
+C327,Services to buildings and dwellings
+C328,Waste management and remediation services
+C329,Educational services
+C330,Offices of physicians
+C331,Offices of dentists
+C332,Offices of other health practitioners
+C333,Outpatient care centers
+C334,Other ambulatory health care services
+C335,Hospitals
+C336,Nursing and residential care facilities
+C337,Social assistance
+C338,"Performing arts, spectator sports, museums, and related activities"
+C339,"Amusements, gambling, and recreation industries"
+C340,Accommodation
+C341,Full-service restaurants
+C342,Limited-service restaurants
+C343,All other food and drinking places
+C344,Repair and maintenance
+C345,Personal and laundry services
+C346,"Religious, grantmaking, civic, professional, and similar organizations"
+C347,Private households
+C348,State and local government (educational services)
+C349,State and local government (hospitals and health services)
+C350,State and local government (other services)
+C351,Federal government enterprises
+C352,State and local government enterprises
+C353,Federal general government (defense)
+C354,Federal general government (nondefense)
+C355,Rest of the world adjustment
+C356,Noncomparable imports
+C357,"Scrap, used and secondhand goods"
+C358,Food and softdrinks at full-service restaurants
+C359,Food and softdrinks at limited-service restaurants
+C360,Food and softdrinks at all other food and drinking places
+C361,Alcoholic beverages at full-service restaurants
+C362,Alcoholic beverages at limited-service restaurants
+C363,Alcoholic beverages at all other food and drinking places
+C364,Mineral procurement for table salt
+C365,Organic and other chemical procurement for food ingredients
+CV01,Vouchers for meals at work
+CV02,Vouchers for employer furnished food and beverages
+CV03,Vouchers for institutional furnished meals and food assistance
+CV04,Vouchers for school furnished meals
+CV05,Vouchers for food and beverage R&D
+CV06,Beef cattle procurement for retail
+CV07,Pork animal procurement for retail
+CV08,Other meat animal procurement for slaughter
+CV09,Raw milk procurement for fresh milk retail
+CV10,Raw milk procurement for dairy products except milk retail
+CV11,Fresh fruit procurement for retail supply
+CV12,Fresh vegetable procurement for retail supply
+CV13,Aquaculture procurement for packaging and for final market sales
+CVO1,Overhead labor cost for redeemed institutional and school vouchers
+CVO2,Overhead costs for other vouchers (CV01 to CV05) 
+L01,Salary and wages
+L02,Output taxes less subsidies
+L03,Operating surplus
+L04,Imports
+X01,Personal consumption expenditures excluding food and beverages
+X02,Private investment
+X03,Government consumption and investment
+X04,Exports
+Xf1101,Food at home: Cereals
+Xf1102,Food at home: Bakery products
+Xf1103,Food at home: Beef
+Xf1104,Food at home: Pork
+Xf1105,Food at home: Other meats
+Xf1106,Food at home: Poultry
+Xf1107,Food at home: Fish and seafood
+Xf1108,Food at home: Fresh milk
+Xf1109,Food at home: Processed dairy products
+Xf1110,Food at home: Fresh eggs
+Xf1111,Food at home: Processed eggs
+Xf1112,Food at home: Fats and oils (including mayonnaise)
+Xf1113,Food at home: Fresh fruits
+Xf1114,Food at home: Fresh vegetables
+Xf1115,"Food at home: Canned, frozen, and dried fruits and vegetables"
+Xf1116,Food at home: Sugar and sweets
+Xf1117,Food at home: Snack foods
+Xf1118,Food at home: Frozen prepared foods
+Xf1119,"Food at home: Processed fruit and vegetable canning and drying (e.g., soups, catsup, pickles)"
+Xf1120,"Food at home: Seasonings, sauces (except tomato), and dressings (excluding mayonnaise)"
+Xf1121,"Food at home: Dry, condensed, and evaporated dairy and non-dairy products"
+Xf1122,Food at home: Tree nuts and peanuts (unprocessed)
+Xf1123,Food at home: Fresh cut produce plus grab-and-go foods
+Xf1124,Food at home: Miscellaneous foods and ingredients
+Xf1125,Food at home: Fruit and vegetable juices
+Xf1126,Food at home: Food consumed on farms
+Xf1127,"Food at home: Coffee, tea, and beverage materials (except soft drinks)"
+Xf1128,Food at home: Soft drinks and bottled water
+Xf1201,Food away: Food at full-service restaurants
+Xf1202,Food away: Food at limited-service restaurants
+Xf1203,Food away: Food at other food and drinking places
+Xf1204,Food away: Food at schools and colleges
+Xf1205,Food away: Food furnished to employees (including military)
+Xf1206,Institutional and employer furnished meals plus food assistance
+Xf1207,Food and non-alcoholic beverages at work (per diem and expensing)
+Xf2101,Alcohol at home: Beer
+Xf2102,Alcohol at home: Wine
+Xf2103,Alcohol at home: Spirits
+Xf2201,Alcohol away: Alcohol at full-service restaurants
+Xf2202,Alcohol away: Alcohol at limited-service restaurants
+Xf2203,Alcohol away: Alcohol at other food and drinking places

@@ -1,0 +1,39 @@
+account_code,account_name,channel,aggregation,is_retail_aisle,processing_tier
+Xf1000,Food,All,Type total,False,Not a Retail Aisle
+Xf1100,Food at home,Food-at-home,Channel total,False,Not a Retail Aisle
+Xf1101,Cereals,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1102,Bakery products,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1103,Beef,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1104,Pork,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1105,Other meats,Food-at-home,Detail,True,Moderately Processed
+Xf1106,Poultry,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1107,Fish and seafood,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1108,Fresh milk,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1109,Processed dairy products,Food-at-home,Detail,True,Moderately Processed
+Xf1110,Fresh eggs,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1111,Processed eggs,Food-at-home,Detail,True,Moderately Processed
+Xf1112,Fats and oils,Food-at-home,Detail,True,Moderately Processed
+Xf1113,Fresh fruits,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1114,Fresh vegetables,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1115,"Canned, frozen, and dried fruits and vegetables",Food-at-home,Detail,True,Moderately Processed
+Xf1116,Sugar and sweets,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1117,Snack foods,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1118,Frozen prepared foods,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1119,Processed fruit and vegetable canning and drying,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1120,"Seasonings, sauces, and dressings",Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1121,"Dry, condensed, and evaporated dairy and non-dairy products",Food-at-home,Detail,True,Moderately Processed
+Xf1122,Tree nuts and peanuts,Food-at-home,Detail,True,Minimally Processed Staples
+Xf1123,Fresh cut produce plus grab-and-go foods,Food-at-home,Detail,True,Moderately Processed
+Xf1124,Miscellaneous foods and ingredients,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1125,Fruit and vegetable juices,Food-at-home,Detail,True,Moderately Processed
+Xf1126,Food consumed on farms,Food-at-home,Detail,False,Not a Retail Aisle
+Xf1127,"Coffee, tea, and beverage materials",Food-at-home,Detail,True,Moderately Processed
+Xf1128,Soft drinks and bottled water,Food-at-home,Detail,True,Highly Processed & Packaged
+Xf1200,Food away from home,Food-away-from-home,Channel total,False,Not a Retail Aisle
+Xf1201,Food at full-service restaurants,Food-away-from-home,Detail,False,Not a Retail Aisle
+Xf1202,Food at limited-service restaurants,Food-away-from-home,Detail,False,Not a Retail Aisle
+Xf1203,Food at other food and drinking places,Food-away-from-home,Detail,False,Not a Retail Aisle
+Xf1204,Food at schools and colleges,Food-away-from-home,Detail,False,Not a Retail Aisle
+Xf1205,Food furnished to employees (including military),Food-away-from-home,Detail,False,Not a Retail Aisle
+Xf1206,Institutional and employer furnished meals plus food assistance,Food-away-from-home,Detail,False,Not a Retail Aisle
+Xf1207,Food and non-alcoholic beverages at work (per diem and expensing),Food-away-from-home,Detail,False,Not a Retail Aisle

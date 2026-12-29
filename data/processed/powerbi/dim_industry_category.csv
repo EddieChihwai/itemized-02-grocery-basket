@@ -1,0 +1,20 @@
+category_id,category_name,plain_english_name,macro_bucket,is_industry_detail,display_order
+1,Industry group total,All Industry Groups Total,Total,False,99
+2,Agribusiness,"Farm Supplies & Inputs (Seeds, Feed, Fertilizer)",Farm & Ag Inputs,True,5
+3,Crops,Crop Farming,Farm & Ag Inputs,True,7
+4,Livestock,Livestock Farming,Farm & Ag Inputs,True,6
+5,"Forestry, fishing, and agricultural services","Forestry, Fishing & Farm Services",Farm & Ag Inputs,True,12
+6,Food processing,Food Factories & Packaging,"Factory, Logistics & Overhead",True,2
+7,Transportation and storage,"Trucking, Rail & Cold Storage","Factory, Logistics & Overhead",True,4
+8,Food wholesale,Wholesale Distributors,"Factory, Logistics & Overhead",True,3
+9,Food retail,Supermarkets & Grocery Stores,Supermarket Retail,True,1
+10,Food services,Ancillary Food Services,"Factory, Logistics & Overhead",True,13
+11,Energy,"Electricity, Fuel & Gas","Factory, Logistics & Overhead",True,9
+12,Finance and insurance,"Banks, Loans & Insurance","Factory, Logistics & Overhead",True,8
+13,Legal and accounting,Legal & Accounting Services,"Factory, Logistics & Overhead",True,11
+14,Advertising,Marketing & Advertising,"Factory, Logistics & Overhead",True,10
+15,Total food dollars,Total Food Dollars (Domestic + Imported),Total,False,95
+16,Domestic food dollars,Domestic Food Dollars,Total,False,96
+17,Farm share,Farm Share (Gross Farm Value),Marketing Bill,False,97
+18,Marketing share,Marketing Share (Post-Farm Chain),Marketing Bill,False,98
+19,Imported food dollars,Imported Food Dollars,Total,False,94

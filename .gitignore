@@ -1,0 +1,22 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+
+# Optional: Uncomment if raw/processed data files are too large or sensitive for Git
+# data/raw/*
+# !data/raw/.gitkeep
+# data/processed/*
+# !data/processed/.gitkeep

@@ -1,0 +1,8 @@
+series_id,series_name,series_group,us_unit,metric_unit,unit_conversion_divisor,display_order
+CUUR0000SAF11,CPI-U: Food at Home (1982-84=100),Macro Benchmark,index,index,1.0,1
+CEU0500000003,Avg Private Hourly Earnings,Macro Benchmark,USD/hr,USD/hr,1.0,2
+APU0000708111,"Eggs, Grade A Large",Grocery Staple,per dozen,per dozen,1.0,3
+APU0000702111,White Pan Bread,Grocery Staple,per lb,per kg,0.453592,4
+APU0000709112,Fresh Whole Milk,Grocery Staple,per gal,per L,3.78541,5
+APU0000FF1101,Boneless Chicken Breast,Grocery Staple,per lb,per kg,0.453592,6
+APU0000703112,100% Ground Beef,Grocery Staple,per lb,per kg,0.453592,7
